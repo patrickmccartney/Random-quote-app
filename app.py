@@ -4,8 +4,8 @@ import random
 app = Flask(__name__)
 
 quotes = [
-    "The best way to predict the future is to invent it. — Alan Kay",
-    "Simplicity is the soul of efficiency. — Austin Freeman",
+    "For the ones who had that notion / that notion deep inside / that it ain't no sin / to be glad you're alive - Bruce Springsteen",
+    "DISCE AUT DISCETE (Learn or leave.)",
     "Code is like humor. When you have to explain it, it’s bad. — Cory House",
     "Make it work, make it right, make it fast. — Kent Beck"
 ]
